@@ -1,0 +1,33 @@
+{
+  "inventory": {
+    "version": 1,
+    "files": [
+      {
+        "path": "copy.jpg",
+        "bytes": 19,
+        "sha256": "4749e78866a6fde8c1776bcf1cb3f1d2e9a709796261ae5f00847e5885ecf636"
+      },
+      {
+        "path": "frame-001.jpg",
+        "bytes": 19,
+        "sha256": "4749e78866a6fde8c1776bcf1cb3f1d2e9a709796261ae5f00847e5885ecf636"
+      },
+      {
+        "path": "frame-002.jpg",
+        "bytes": 19,
+        "sha256": "5810f09f7a0befaee4f08488cb9bfb469ee7a5b9645c10943208bf10c2137be1"
+      }
+    ],
+    "errors": []
+  },
+  "duplicates": [
+    {
+      "sha256": "4749e78866a6fde8c1776bcf1cb3f1d2e9a709796261ae5f00847e5885ecf636",
+      "bytes_each": 19,
+      "paths": [
+        "copy.jpg",
+        "frame-001.jpg"
+      ]
+    }
+  ]
+}
